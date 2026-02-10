@@ -1,0 +1,10 @@
+langchain>=1.0.0
+langchain-openai
+langchain-anthropic
+langgraph
+langchain-mcp-adapters
+langchain-ollama
+mcp
+fastapi
+uvicorn
+httpx
